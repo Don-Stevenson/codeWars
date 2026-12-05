@@ -1,0 +1,19 @@
+DRIVER EXPENSE INVOICE
+====================================================
+Client:   Tepperman
+Driver:   Don Stevenson
+Dates:    2026-11-04 to 2026-11-06
+Prepared: 2026-11-08
+----------------------------------------------------
+gas                     $39.41 USD -->    $57.36 CAD
+gas                     $72.00 USD -->   $104.80 CAD
+gas                     $60.01 USD -->    $87.34 CAD
+gas                     $24.02 USD -->    $34.96 CAD
+gas                     $66.00 USD -->    $96.06 CAD
+----------------------------------------------------
+TOTAL                                    $380.52 CAD
+====================================================
+
+Note: USD amounts are converted to CAD at the
+daily exchange rate of 1.42, plus the incurred
+2.5% currency conversion fee.

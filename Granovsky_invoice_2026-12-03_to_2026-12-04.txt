@@ -1,0 +1,21 @@
+DRIVER EXPENSE INVOICE
+====================================================
+Client:   Granovsky
+Driver:   Don Stevenson
+Dates:    2026-12-03 to 2026-12-04
+Prepared: 2026-12-05
+----------------------------------------------------
+TO overnight parking                      $23.44 CAD
+gas                     $32.00 USD -->    $46.90 CAD
+gas                     $51.00 USD -->    $74.75 CAD
+gas                     $45.00 USD -->    $65.96 CAD
+gas                     $25.00 USD -->    $36.64 CAD
+uber to trirail                           $15.00 CAD
+trirail to FLL           $7.00 USD -->    $10.26 CAD
+----------------------------------------------------
+TOTAL                                    $272.95 CAD
+====================================================
+
+Note: USD amounts are converted to CAD at the
+daily exchange rate of 1.43, plus the incurred
+2.5% currency conversion fee.
